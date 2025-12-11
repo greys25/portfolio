@@ -1,0 +1,115 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mary Grace Orcales - Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-white">
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <div class="logo">Grace.</div>
+
+      <!-- Hamburger -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section id="contact" style="background-image: url(/images/cspc.jpg);">
+    <div class="contact-container">
+
+      <!-- Left Column: Contact Info -->
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <ul>
+          <li><strong>Email:</strong> maorcales@my.cspc.edu.ph</li>
+          <li><strong>Phone:</strong> +63 9930 302 623</li>
+          <li><strong>Location:</strong> Sto.Domingo, Nabua, Camarines Sur</li>
+        </ul>
+
+        <h3>Find me on:</h3>
+        <div class="social-links">
+          <a href="https://www.facebook.com/grace.orcales.718" target="_blank">
+            <img src="images/facebook.png" alt="Facebook">
+          </a>
+          <a href="https://www.instagram.com/itzgrc_e?igsh=cmxobnZkNWhqdm1k" target="_blank">
+            <img src="images/instagram.png" alt="Instagram">
+          </a>
+          <a href="#" target="_blank">
+            <img src="images/twitter.png" alt="Twitter">
+          </a>
+          <a href="#" target="_blank">
+            <img src="images/linkedin.png" alt="LinkedIn">
+          </a>
+          <a href="#" target="_blank">
+            <img src="images/github.png" alt="Github">
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Contact Form -->
+      <div class="contact-form">
+        <h2>Send me a message</h2>
+        <form action="#" method="post">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="subject">Subject:</label>
+          <input type="text" id="subject" name="subject" required>
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Grace Orcales. All rights reserved.</p>
+  </footer>
+
+  <!-- For Mobile Header -->
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const nav = document.querySelector('header nav');
+
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  </script>
+</body>
+
+</html>

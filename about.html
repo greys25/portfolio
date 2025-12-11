@@ -1,0 +1,110 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mary Grace Orcales - Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">Grace.</div>
+
+            <!-- Hamburger -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="project.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" style="background-image: url('images/cspc.jpg');">
+        <div class="about-container">
+            <div class="about-box about-intro">
+                <div class="about-avatar">
+                    <img src="images/gg.jpg" alt="Grace's Photo">
+                </div>
+                <div class="about-description">
+                    <h2>Hi, I'm <span>Grace</span></h2>
+                    <p>
+                        I’m an 18-year-old first-year Computer Science student from Camarines Sur Polytechnic Colleges.
+                        I’m the only girl among 3 brothers who inspired me to explore computers, which is why I chose
+                        CS.
+                        I’m passionate about merging technology with creativity and love bringing ideas to life!
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-box">
+                <h3>Educational Background</h3>
+                <p>
+                    Bachelor of Science in Computer Science, First Year, Camarines Sur Polytechnic Colleges.
+                </p>
+            </div>
+
+            <div class="about-row">
+                <div class="about-box">
+                    <h3>My Skills</h3>
+                    <ul>
+                        <li>Creativity</li>
+                        <li>Communication</li>
+                        <li>Adaptability</li>
+                        <li>Operating Systems</li>
+                        <li>Communication Tools</li>
+                    </ul>
+                </div>
+
+                <div class="about-box">
+                    <h3>My Hobbies</h3>
+                    <ul>
+                        <li>Drawing</li>
+                        <li>Communicating</li>
+                        <li>Computers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="about-box quote">
+                <h3>“Opportunities don't happen, you create them.”</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Grace Orcales. All rights reserved.</p>
+    </footer>
+
+    <!-- For Mobile Header -->
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const nav = document.querySelector('header nav');
+
+        hamburger.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

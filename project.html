@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mary Grace Orcales - Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <div class="logo">Grace.</div>
+
+      <!-- Hamburger -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html" class="active">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Project Section -->
+  <section id="projects" style="background-image: url('images/cspc.jpg');">
+    <div class="projects-container">
+      <h2>Grace's Projects</h2>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <img src="images/rubiks.png" alt="3D Rubik's Cube">
+          <div class="project-info">
+            <h3>3D Rubik's Cube</h3>
+            <p>
+              This 3D Rubik’s Cube project showcases interactive transformations such as rotation, reflection, and
+              scaling, allowing users to explore the fundamentals of 3D graphics. This project not only highlights
+              creativity and technical skills but also helps improve problem-solving and spatial awareness.
+            </p>
+            <p><strong>Technologies:</strong> HTML, Python</p>
+            <p><strong>Status:</strong> Completed</p>
+            <a href="#" target="_blank" class="project-link">View Project</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <img src="images/portfolio.png" alt="Portfolio">
+          <div class="project-info">
+            <h3>Portfolio</h3>
+            <p>
+              This portfolio serves as a personal showcase that highlights my background, skills, and creative work in a
+              clean and organized way. Designed with a minimalist approach, it focuses on clarity and simplicity. It
+              reflects my attention to detail, design sense, and ability to create user-friendly digital experiences.
+            </p>
+            <p><strong>Technologies:</strong> HTML, CSS</p>
+            <p><strong>Status:</strong> In progress</p>
+            <a href="#" target="_blank" class="project-link">View Project</a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <img src="images/games.png" alt="Online Games">
+          <div class="project-info">
+            <h3>Online Games</h3>
+            <p>
+              Online gaming is the act of playing video games over an internet connection, enabling players to connect
+              and interact with others virtually. It has a variety of genres, including action, adventure,
+              role-playing, strategy, and sports, social, and skill development.
+            </p>
+            <p><strong>Technologies:</strong> JavaScript, C++, Python</p>
+            <p><strong>Status:</strong> Future plan</p>
+            <a href="#" target="_blank" class="project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Grace Orcales. All rights reserved.</p>
+  </footer>
+
+  <!-- For Mobile Header -->
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const nav = document.querySelector('header nav');
+
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  </script>
+</body>
+
+</html>

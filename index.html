@@ -1,0 +1,119 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mary Grace Orcales - Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body style="background-image: url('images/cspc.jpg');">
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <div class="logo">Grace.</div>
+
+      <!-- Hamburger -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="hero">
+      <!-- Social media icons -->
+      <div class="socmed">
+        <a href="https://www.facebook.com/grace.orcales.718" target="_blank">
+          <img src="images/facebook.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/itzgrc_e?igsh=cmxobnZkNWhqdm1k" target="_blank">
+          <img src="images/instagram.png" alt="Instagram">
+        </a>
+        <a href="#" target="_blank">
+          <img src="images/twitter.png" alt="Twitter">
+        </a>
+        <a href="#" target="_blank">
+          <img src="images/linkedin.png" alt="LinkedIn">
+        </a>
+        <a href="#" target="_blank">
+          <img src="images/github.png" alt="Github">
+        </a>
+      </div>
+
+      <!-- Description -->
+      <div class="description">
+        <h1>
+          <span class="welcome">Welcome to,</span><br>
+          <span class="portfolio">Grace's Portfolio</span>
+        </h1>
+        <p>
+          Computer Science student from Camarines Sur Polytechnic Colleges. Passionate about merging technology with
+          creativity. Explore this portfolio to see more about me and my projects.
+        </p>
+        <div class="btn-group">
+          <a href="project.html" class="btn-primary">Explore My Portfolio</a>
+          <a href="contact.html" class="btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Profile Image -->
+      <div class="box">
+        <div class="content">
+          <img src="images/gg.jpg" alt="Your Picture">
+        </div>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="overview-container">
+        <h2>Portfolio Overview</h2>
+        <p>
+          Welcome to my portfolio! Here you will find a collection of my projects, skills, and experiences. Explore my
+          web
+          development projects, design works, and other creative solutions I have worked on. Feel free to navigate to
+          each
+          section to learn more about my journey and capabilities in technology and design.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Grace Orcales. All rights reserved.</p>
+  </footer>
+
+  <!-- For Mobile Header -->
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const nav = document.querySelector('header nav');
+
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  </script>
+</body>
+
+</body>
+
+</html>
